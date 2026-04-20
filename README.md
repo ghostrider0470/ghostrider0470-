@@ -11,7 +11,7 @@
 ![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
 ![MCP](https://img.shields.io/badge/-MCP-6B4FBB?style=flat-square)
 
-> Founder & CEO of [Horizon Tech](https://horizon-tech.io). Currently building [Arkived](https://arkived.app) — an agent-native storage client for Microsoft Azure, written in Rust. Previously: a decade of enterprise infrastructure across the Western Balkans that millions of people rely on and will never see.
+> Founder & CEO of [Horizon Tech](https://horizon-tech.io). Currently building [Arkived](https://arkived.app) — an agent-native storage client for Microsoft Azure, written in Rust. Previously: a decade of enterprise infrastructure across the Europe that millions of people rely on and will never see.
 
 ## Current projects
 
